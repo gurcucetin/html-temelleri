@@ -1,0 +1,17 @@
+body {
+    font-family: Arial,  sans-serif;
+    background-color: #f5f5f5;
+    color: #333333;
+}
+h1{
+    counter-reset: #635bff;
+}
+h2{
+    color: #444444 ;
+}
+a{
+    counter-reset: #635bff;
+}
+image{
+    border-radius: 12px;
+}
