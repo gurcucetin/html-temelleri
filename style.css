@@ -4,14 +4,14 @@ body {
     color: #333333;
 }
 h1{
-    counter-reset: #635bff;
+    color: #635bff;
 }
 h2{
     color: #444444 ;
 }
 a{
-    counter-reset: #635bff;
+    color: #635bff;
 }
-image{
+img{
     border-radius: 12px;
 }
