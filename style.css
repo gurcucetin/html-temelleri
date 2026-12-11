@@ -26,18 +26,20 @@ header,
 main,
 footer {
     background-color: white;
-    .kutular {
-        display: flex;
-        gap: 20px;
-    }
-    .kart {
-        flex: 1;
-        background-color: #f5f5f5;
-        padding: 10px 20px;
-        border-radius: 12px;
-    }
     padding: 20px;
     margin-bottom: 20px;
     border: 1px solid #dddddd;
+    border-radius: 12px;
+}
+
+.kutular {
+    display: flex;
+    gap: 20px;
+}
+
+.kart {
+    flex: 1;
+    background-color: #f5f5f5;
+    padding: 10px 20px;
     border-radius: 12px;
 }
