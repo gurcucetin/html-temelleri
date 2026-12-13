@@ -1,4 +1,3 @@
-Satır	Yazı	Anlamı
-1	.env	Gizli bilgiler
-2	node_modules/	npm paketleri (/ = klasör)
-3	*.log	.log ile biten her dosya (* jokerini terminalden biliyorsun)
+.env
+node_modules/
+*.log
