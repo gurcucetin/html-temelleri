@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kayit Formu">
+    <title>Kayit Formu</title>
+</head>
+
+<body>
+    <div style="width: 400px; border: 1px solid black; background-color: rgba(0,0,0,0.1);"><br>
+        <form action="kayit.php" method="post">
+            <input type="text" name="username" id="ad1" placeholder="Kullanici Adi"><label for="ad1">Kullanici
+                Adi</label><br><br>
+            <input type="password" name="parola" id="password" placeholder="Parola"><label
+                for="password">Parola</label><br><br>
+            <input type="date" name="tarih" id="tarih"><label for="tarih">Doğum Tarihi</label><br><br>
+            <label for="aciklama">Aciklama Giriniz</label><br>
+            <textarea name="aciklama" id="aciklama"></textarea><br><br>
+            <label for="il">Il Seciniz</label>
+            <select name="secim" id="il">
+                <option value="Adana">Adana</option>
+                <option value="Adiyaman">Adiyaman</option>
+                <option value="Bursa">Bursa</option>
+                <option value="Mersin" selected="selected">Mersin</option>
+            </select>
+            <p>Cinsiyet Seciniz</p>
+            <input type="radio" name="cinsiyet" id="cinsiyet" value="Kadin"><label for="cinsiyet">Kadin</label>
+            <input type="radio" name="cinsiyet" id="cinsiyet2" value="Erkek"><label
+                for="cinsiyet2">Erkek</label><br><br>
+            <p>Ilgi Alanlarinizi Seciniz</p>
+            <input type="checkbox" name="ilgi1" id="ilg1"><label for="ilg1">Futbol</label>
+            <input type="checkbox" name="ilgi2" id="ilg2"><label for="ilg2">Yuzme</label>
+            <input type="checkbox" name="ilgi3" id="ilg3"><label for="ilg3">Resim</label>
+            <input type="checkbox" name="ilgi4" id="ilg4"><label for="ilg4">Seyahat</label>
+            <input type="checkbox" name="ilgi5" id="ilg5"><label for="ilg5">Muzik</label><br><br>
+            <button type="submit">Gönder</button><br><br>
+            <button type="reset">Sifirla</button><br><br>
+        </form>
+        <table border="1">
+            <tr>
+                <th>Konu</th>
+                <th>Durum</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Ogrendim</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Ogreniyorum</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>
